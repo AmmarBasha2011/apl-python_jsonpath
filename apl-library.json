@@ -1,0 +1,20 @@
+{
+  "name": "python_jsonpath",
+  "package": "python-jsonpath",
+  "version": "1.0.0",
+  "title": "مكتبة python_jsonpath — مكتبة jsonpath للغة APL للغة APL",
+  "description": "مكتبة jsonpath للغة APL. كلمات عربية للغة APL تلف حزمة jsonpath.",
+  "entry": "python_jsonpath_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-jsonpath"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_jsonpath"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_jsonpath"
+}
